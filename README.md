@@ -3,7 +3,7 @@ Generador de mac
 
 
 git clone
-https://github.com/Stefy12342/genmac2.git
+https://github.com/Stefy12342/genmac2
 
 cd genmac2
 

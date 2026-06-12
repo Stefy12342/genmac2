@@ -3,7 +3,7 @@ Generador de mac
 
 
 git clone
-https://github.com/Stefy12342/genmac2/blob/main/generadormacfs1.py
+https://github.com/Stefy12342/genmac2.git
 
 cd genmac2
 
